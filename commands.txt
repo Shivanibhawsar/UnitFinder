@@ -1,0 +1,10 @@
+msiexec /quiet /i Memurai-Developer-v4.1.2.msi INSTALLFOLDER="C:\Program Files\Memurai" ADD_INSTALLFOLDER_TO_PATH=1 INSTALL_SERVICE=0 
+
+Service install and start - to keep redis active all the time on 6379 port
+memurai.exe --service-install memurai.conf
+memurai.exe --service-start
+
+For PowerBi onnector
+"C:\Program Files\MongoDB\Connector for BI\2.14\bin\mongosqld.exe"
+
+RUN: pip install "flask[async]"
